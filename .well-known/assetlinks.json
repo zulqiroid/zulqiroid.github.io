@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zul.moviehub",
+      "sha256_cert_fingerprints": [
+        "24:8E:CC:E6:48:FC:29:20:F2:EA:B7:39:AE:55:EB:50:3B:8D:17:3C:48:E8:9F:0F:DB:A5:E7:0F:D2:0A:12:EF"
+      ]
+    }
+  }
+]
